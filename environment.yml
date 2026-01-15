@@ -1,0 +1,31 @@
+name: scrna-seq-pipeline
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # Core tools
+  - fastqc=0.12.1
+  - multiqc=1.21
+  - star=2.7.11b
+  - r-base=4.3.2
+  
+  # R packages via conda
+  - r-seurat=5.0.1
+  - r-dplyr=1.1.4
+  - r-ggplot2=3.5.0
+  - r-matrix=1.6.5
+  - r-data.table
+  
+  # Utilities
+  - wget
+  - curl
+  - tar
+  - gzip
+  
+  # Optional: R packages that might be needed
+  - r-plotly
+  - r-patchwork
+  - r-reshape2
+  - r-viridis
+

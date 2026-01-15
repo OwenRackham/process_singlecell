@@ -1,0 +1,4 @@
+sample_id,fastq_path
+AG_TO,../data/trophoblast_scrna/01.RawData/AG_TO
+AG_TSC,../data/trophoblast_scrna/01.RawData/AG_TSC
+

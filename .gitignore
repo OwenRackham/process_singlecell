@@ -1,0 +1,29 @@
+# Nextflow
+work/
+.nextflow/
+*.log
+.nextflow.log*
+
+# Results
+results/
+output/
+
+# Reference data
+../data/references/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+
